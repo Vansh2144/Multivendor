@@ -9,6 +9,11 @@ backend/.env
 frontend/.env
 *.env
 
+# Databases
+*.db
+*.db-journal
+*.sqlite
+
 # Build outputs
 dist/
 build/
