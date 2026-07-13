@@ -36,6 +36,5 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Internal Server Error' });
 });
 
-app.listen(PORT, () => {
-  console.log(`🚀 MultiMart Backend Server running on port ${PORT}`);
-});
+export default app;
+
